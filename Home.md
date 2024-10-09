@@ -43,14 +43,14 @@ Pages des compétences:
 
 # Routes
 `POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
-Description : Cette route permet de créer un nouvel utilisateur. Le corps de la requête doit inclure un identifiant (id), un nom (name), et un email (email).
+**Description **: Cette route permet de créer un nouvel utilisateur. Le corps de la requête doit inclure un identifiant (id), un nom (name), et un email (email).
 `GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
-Description : Cette route permet de récupérer les informations de l'utilisateur actuellement connecté. Le système renverra le nom et l'email de l'utilisateur.
+**Description :** Cette route permet de récupérer les informations de l'utilisateur actuellement connecté. Le système renverra le nom et l'email de l'utilisateur.
 
  POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
 **Description :** Ajoute une nouvelle compétence pour un utilisateur. Le corps de la requête doit inclure le nom de la compétence (`name`) et son niveau (`level`).
 `GET /skills`: ` {"name" :"NodeJs", "level":"novice"}`
-  **Description :** Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
+ ** Description : **Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
 
 `PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
 
