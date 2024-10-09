@@ -63,7 +63,7 @@ Pages des compétences:
 ** Description :** Ajoute un nouvel objectif à une compétence. Le corps de la requête inclut le nom de l'objectif (`name`) et la progression actuelle (`progression`).  
  
 `GET /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
-**  Description :**Récupère les objectifs planifiés pour une compétence, ainsi que leur niveau de progression.  
+**  Description :** Récupère les objectifs planifiés pour une compétence, ainsi que leur niveau de progression.  
    
 `PUT /goals`:`{"name": "démarrer un serveur", "Progression": 100%}`
 **  Description :** Met à jour la progression d'un objectif. Cette route permet de marquer un objectif comme atteint en mettant à jour la progression à 100%.  
