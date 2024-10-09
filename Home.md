@@ -21,6 +21,7 @@ Si les champs obligatoires ne sont pas remplis envoyer un message d'erreur sur l
 Si les deux mots de passes ne correspondent pas, envoyer un message d'erreur
 
 ![image](https://github.com/user-attachments/assets/8fba6ac9-c14b-43a5-8c89-31bc46e38fbc)
+
 Page de connexion:
 -champ adresse email
 -champ mot de passe 
