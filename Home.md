@@ -37,11 +37,12 @@ Cette page doit faire l'objet d'un appel à la route
 ![image](https://github.com/user-attachments/assets/e62218e0-4630-427c-9727-492dbcc96ccf)
 
 
+
 # Routes
 `POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
-
+Description : Cette route permet de créer un nouvel utilisateur. Le corps de la requête doit inclure un identifiant (id), un nom (name), et un email (email).
 `GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
-
+Description : Cette route permet de récupérer les informations de l'utilisateur actuellement connecté. Le système renverra le nom et l'email de l'utilisateur.
 
 
 
