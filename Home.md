@@ -51,13 +51,13 @@ Pages des compétences:
 **Description**: Ajoute une nouvelle compétence pour un utilisateur. Le corps de la requête doit inclure le nom de la compétence (`name`) et son niveau (`level`).
 
 `GET /skills`: ` {"name" :"NodeJs", "level":"novice"}`
- ** Description : **Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
+ ** Description : ** Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
 
 `PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
 **Description** :Met à jour une compétence existante. Il est possible de modifier le nom ou le niveau de la compétence via cette route.  
 
 `DELETE /skills`: `{"name" :"NodeJs", "level":"novice"}`
-**Description :**Supprime une compétence d'un utilisateur. L'ID de la compétence à supprimer doit être fourni dans l'URL de la requête.  
+**Description :** Supprime une compétence d'un utilisateur. L'ID de la compétence à supprimer doit être fourni dans l'URL de la requête.  
 
 `POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
 ** Description :** Ajoute un nouvel objectif à une compétence. Le corps de la requête inclut le nom de l'objectif (`name`) et la progression actuelle (`progression`).  
