@@ -30,6 +30,6 @@ Page d’accueil:
 # Routes
 `POST /user`: `{"id": 1234, "name": "UserName", "email": "user@gmail.com}`
 
-`POST /skills`: {"name" : "name"
+`POST /skills`: {"name" :"NodeJs", "level":novice}`
 
 
