@@ -45,7 +45,8 @@ Page des compétences:
 
 `POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
 
-`GET /skills`: 
+`GET /skills`: ` {"name" :"NodeJs", "level":"novice"}`
 
+`PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
 
-
+`DELETE \skills`:
