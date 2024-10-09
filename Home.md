@@ -28,6 +28,8 @@ Page d’accueil:
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
 # Routes
-`POST /user`: `{"id": 1234, "name": "Pierre", "email": "pierre@gmail.com}`
+`POST /user`: `{"id": 1234, "name": "UserName", "email": "user@gmail.com}`
+
+`POST /skills`: {"name" : "name"
 
 
