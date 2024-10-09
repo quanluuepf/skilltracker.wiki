@@ -43,27 +43,45 @@ Pages des compétences:
 
 # Routes
 `POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
+
 **Description :** Cette route permet de créer un nouvel utilisateur. Le corps de la requête doit inclure un identifiant (id), un nom (name), et un email (email).
+
+
 `GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
+
 **Description :** Cette route permet de récupérer les informations de l'utilisateur actuellement connecté. Le système renverra le nom et l'email de l'utilisateur.
 
+
  `POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
+
 **Description**: Ajoute une nouvelle compétence pour un utilisateur. Le corps de la requête doit inclure le nom de la compétence (`name`) et son niveau (`level`).
 
+
 `GET /skills`: ` {"name" :"NodeJs", "level":"novice"}`
- ** Description : ** Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
+
+ ** Description : ** Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son niveau
+
 
 `PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
+
 **Description** :Met à jour une compétence existante. Il est possible de modifier le nom ou le niveau de la compétence via cette route.  
 
+
 `DELETE /skills`: `{"name" :"NodeJs", "level":"novice"}`
+
 **Description :** Supprime une compétence d'un utilisateur. L'ID de la compétence à supprimer doit être fourni dans l'URL de la requête.  
 
+
 `POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
+
 ** Description :** Ajoute un nouvel objectif à une compétence. Le corps de la requête inclut le nom de l'objectif (`name`) et la progression actuelle (`progression`).  
+
  
 `GET /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
-**  Description :** Récupère les objectifs planifiés pour une compétence, ainsi que leur niveau de progression.  
+
+**  Description :** Récupère les objectifs planifiés pour une compétence, ainsi que leur niveau de progression.
+  
    
 `PUT /goals`:`{"name": "démarrer un serveur", "Progression": 100%}`
+
 **  Description :** Met à jour la progression d'un objectif. Cette route permet de marquer un objectif comme atteint en mettant à jour la progression à 100%.  
