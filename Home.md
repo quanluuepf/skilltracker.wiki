@@ -31,12 +31,20 @@ Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
+Page des compétences:
+-liste de toutes les compétences 
 
 
 # Routes
-`POST /user`: `{"id": 1234, "name": "UserName", "email": "user@gmail.com}`
+`POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
 
-`POST /skills`:` {"name" :"NodeJs", "level":novice, "progression":55%}`
+`GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
+
+`POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
+
+`POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
+
+`GET /skills`: 
 
 
 
