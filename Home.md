@@ -57,3 +57,5 @@ Cette page doit faire l'objet d'un appel à la route
 `POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
 
 `GET /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
+
+`PUT /goals`:`{"name": "démarrer un serveur", "Progression": 100%}`
