@@ -1,10 +1,12 @@
 Spéculation d'application: skill tracker
+
 Description:
 Skill tracker est une application 
 Utilisateur non connecté:
 -lien "s'inscrire" pour etre redirigé vers une page d'inscription (pas de compte):
 -lien "se connecté" pour être redirigé vers une page de connexion (compte déjà existant )
 
+![image](https://github.com/user-attachments/assets/95d0147d-901c-41a4-865d-5fafa08364b9)
 
 Page d'inscription:
 -Champ nom (obligatoire)
@@ -13,8 +15,19 @@ Page d'inscription:
 -Champ mot de passe ( obligatoire)
 -champ confirmer mot (obligatoire)
 
+![image](https://github.com/user-attachments/assets/bf332e23-aa67-4784-b8f7-ff345310812b)
+
+Si les champs obligatoires ne sont pas remplis envoyer un message d'erreur sur le champs vide
+Si les deux mots de passes ne correspondent pas, envoyer un message d'erreur
+
+![image](https://github.com/user-attachments/assets/8fba6ac9-c14b-43a5-8c89-31bc46e38fbc)
+
+
 Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
+
+# Routes
+`POST /user`: `{"id": 1234, "name": "Pierre", "email": "pierre@gmail.com}`
 
 
