@@ -48,7 +48,7 @@ Pages des compétences:
 **Description :** Cette route permet de récupérer les informations de l'utilisateur actuellement connecté. Le système renverra le nom et l'email de l'utilisateur.
 
  POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
-**Description :** Ajoute une nouvelle compétence pour un utilisateur. Le corps de la requête doit inclure le nom de la compétence (`name`) et son niveau (`level`).
+****Description** :** Ajoute une nouvelle compétence pour un utilisateur. Le corps de la requête doit inclure le nom de la compétence (`name`) et son niveau (`level`).
 `GET /skills`: ` {"name" :"NodeJs", "level":"novice"}`
  ** Description : **Récupère les compétences existantes pour un utilisateur. La réponse inclut le nom de la compétence et son nivea 
 
