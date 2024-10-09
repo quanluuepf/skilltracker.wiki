@@ -21,15 +21,22 @@ Si les champs obligatoires ne sont pas remplis envoyer un message d'erreur sur l
 Si les deux mots de passes ne correspondent pas, envoyer un message d'erreur
 
 ![image](https://github.com/user-attachments/assets/8fba6ac9-c14b-43a5-8c89-31bc46e38fbc)
+Page de connexion:
+-champ adresse email
+-champ mot de passe 
 
+L'inscription et la connexion doit faire l'objet d'un appel d'une route `POST \user` pour créer un utilisateur
 
 Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
+
+
 # Routes
 `POST /user`: `{"id": 1234, "name": "UserName", "email": "user@gmail.com}`
 
-`POST /skills`:` {"name" :"NodeJs", "level":novice}`
+`POST /skills`:` {"name" :"NodeJs", "level":novice, "progression":55%}`
+
 
 
