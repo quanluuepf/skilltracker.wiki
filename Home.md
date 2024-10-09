@@ -32,8 +32,7 @@ Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
-Page des compétences:
--liste de toutes les compétences 
+
 
 
 # Routes
@@ -42,6 +41,7 @@ Page des compétences:
 `GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
 
 `POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
+``
 
 `POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
 
@@ -49,4 +49,4 @@ Page des compétences:
 
 `PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
 
-`DELETE \skills`:
+`DELETE /skills`: `{"name" :"NodeJs", "level":"novice"}`
