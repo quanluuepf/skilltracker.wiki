@@ -32,7 +32,7 @@ Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
-
+Cette page doit faire l'objet d'un appel à la route 
 
 
 # Routes
