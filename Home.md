@@ -41,6 +41,16 @@ Pages des compétences:
 ![image](https://github.com/user-attachments/assets/e2ccbd00-93ce-478c-8c79-fb5e12ddc0ce)
 
 
+
+
+Pages objectif:
+
+![image](https://github.com/user-attachments/assets/26df8857-9e88-4de5-b53c-3051e94d7b69)
+
+
+
+
+
 # Routes
 `POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
 
