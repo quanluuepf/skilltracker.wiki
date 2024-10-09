@@ -32,10 +32,13 @@ Page d’accueil:
 -Nom prénom d’utilisateur
 - un titre :”Vos objectifs en cours”: Progression des objectifs en cours avec le temps restant avec une progress bar pour suivre l'avancement des objectifs en cour.
 
-Cette page doit faire l'objet d'un appel à la route 
 
 ![image](https://github.com/user-attachments/assets/e62218e0-4630-427c-9727-492dbcc96ccf)
 
+Pages des compétences:
+-Chaque compétences affiche le niveau de l'utilisateur . En cliquant sur une compétence l'utilisateur a accès a des objectifs
+
+![image](https://github.com/user-attachments/assets/e2ccbd00-93ce-478c-8c79-fb5e12ddc0ce)
 
 
 # Routes
