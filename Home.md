@@ -34,6 +34,8 @@ Page d’accueil:
 
 Cette page doit faire l'objet d'un appel à la route 
 
+![image](https://github.com/user-attachments/assets/e62218e0-4630-427c-9727-492dbcc96ccf)
+
 
 # Routes
 `POST /user`: `{"id": 1234, "name": "Bob", "email": "user@gmail.com}`
