@@ -40,8 +40,8 @@ Page d’accueil:
 
 `GET /user`: `{"name": "Bob", "email" : "user@gmail.com" }`
 
-`POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
-``
+
+
 
 `POST /skills`:` {"name" :"NodeJs", "level":"novice"}`
 
@@ -50,3 +50,8 @@ Page d’accueil:
 `PUT /skills` : `{"name" :"NodeJs", "level":"novice"}`
 
 `DELETE /skills`: `{"name" :"NodeJs", "level":"novice"}`
+
+
+`POST /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
+
+`GET /goals`:`{"name": "démarrer un serveur", "Progression": 55%}`
